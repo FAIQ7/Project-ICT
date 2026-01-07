@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | DropHunter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="brand">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="m16 10-4 4-4-4" />
+                </svg>
+                DropHunter
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html" class="active">Products</a>
+                <a href="saved.html">Saved</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding: 2rem 0;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h1>Trending Products</h1>
+            <div style="display: flex; gap: 1rem;">
+                <input type="text" id="searchInput" placeholder="Search..." class="form-input" style="width: 300px;">
+                <select id="categoryFilter" class="form-input" style="width: auto;">
+                    <option value="all">All Categories</option>
+                    <option value="tech">Tech & Gadgets</option>
+                    <option value="home">Home & Decor</option>
+                    <option value="beauty">Beauty & Health</option>
+                    <option value="kids">Kids & Baby</option>
+                    <option value="pet">Pet Supplies</option>
+                    <option value="car">Car Accessories</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="productsGrid" class="grid grid-cols-3">
+            <!-- Products injected by JS -->
+            <div class="card" style="padding: 2rem; text-align: center; grid-column: 1 / -1; opacity: 0.5;">
+                Loading Catalog...
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 DropHunter. CSC320 A Project by Faiq, Sharjeel, Huzaifa.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

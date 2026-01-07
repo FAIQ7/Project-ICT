@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Analysis | DropHunter</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="brand">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10" />
+                    <path d="m16 10-4 4-4-4" />
+                </svg>
+                DropHunter
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="saved.html">Saved</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container" style="padding: 3rem 0;">
+        <div
+            style="background: var(--color-surface); border-radius: var(--radius-lg); border: 1px solid var(--color-border); overflow: hidden;">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0;">
+                <div style="background: #000;">
+                    <img id="detailImage" src="" alt="Product"
+                        style="width: 100%; height: 100%; object-fit: cover; min-height: 400px;">
+                </div>
+                <div style="padding: 2.5rem;">
+                    <h1 id="detailTitle" style="font-size: 2rem;">Loading...</h1>
+                    <p id="detailDesc">Please select a product from the list.</p>
+
+                    <div class="metric-grid">
+                        <div class="metric-item">
+                            <div>Supplier Cost</div>
+                            <div id="detailCost">$0.00</div>
+                        </div>
+                        <div class="metric-item">
+                            <div>Total Orders</div>
+                            <div id="detailOrders">0</div>
+                        </div>
+                        <div class="metric-item">
+                            <div>Rating</div>
+                            <div id="detailRating">0.0</div>
+                        </div>
+                        <div class="metric-item">
+                            <div>Saturating?</div>
+                            <div style="color: #fbbf24;">Medium</div>
+                        </div>
+                    </div>
+
+                    <div
+                        style="background: rgba(59,130,246,0.1); padding: 1.5rem; border-radius: var(--radius-md); margin-bottom: 2rem;">
+                        <h3 style="font-size: 1.25rem; margin-bottom: 1rem;">Profit Calculator</h3>
+                        <div class="form-group">
+                            <label class="form-label">Target Selling Price ($)</label>
+                            <input type="number" id="sellingPrice" class="form-input" placeholder="e.g. 29.99">
+                        </div>
+                        <div
+                            style="display: flex; justify-content: space-between; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 1rem;">
+                            <div>
+                                <span style="display:block; font-size:0.8rem; color:var(--color-text-muted);">Est.
+                                    Profit</span>
+                                <span id="profitDisplay" style="font-size: 1.5rem; font-weight: 700;">$0.00</span>
+                            </div>
+                            <div style="text-align: right;">
+                                <span
+                                    style="display:block; font-size:0.8rem; color:var(--color-text-muted);">Margin</span>
+                                <span id="marginDisplay" style="font-size: 1.5rem; font-weight: 700;">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <button id="saveBtn" class="btn btn-primary" style="width: 100%;">Save to Favorites</button>
+                    <a href="products.html"
+                        style="display: block; text-align: center; margin-top: 1rem; color: var(--color-text-muted); font-size: 0.9rem;">Back
+                        to Browse</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
